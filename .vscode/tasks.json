@@ -1,0 +1,22 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Watch: OCLive.Web",
+      "type": "process",
+      "command": "dotnet",
+      "args": [
+        "watch",
+        "--launch-profile",
+        "development",
+        "--project",
+        "${workspaceFolder}/src/OCLive.Web/OCLive.Web.csproj",
+        "run"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "problemMatcher": "$msCompile"
+    }
+  ]
+}
