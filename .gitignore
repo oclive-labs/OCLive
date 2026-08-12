@@ -57,3 +57,4 @@ TestResult.xml
 nunit-*.xml
 
 docs/
+**/appsettings.override.json
