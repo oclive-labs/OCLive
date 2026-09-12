@@ -1,5 +1,4 @@
 <Project Sdk="Microsoft.NET.Sdk.BlazorWebAssembly">
-
   <PropertyGroup>
     <TargetFramework>net10.0</TargetFramework>
     <ImplicitUsings>enable</ImplicitUsings>
@@ -17,5 +16,4 @@
     <ProjectReference Include="..\OCLive.UI\OCLive.UI.csproj" />
     <ProjectReference Include="..\OCLive.Contracts\OCLive.Contracts.csproj" />
   </ItemGroup>
-
 </Project>

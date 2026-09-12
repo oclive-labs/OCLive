@@ -1,5 +1,3 @@
-using Microsoft.Extensions.DependencyInjection;
-
 namespace OCLive.Web.Extensions;
 
 public static class ServiceCollectionExtensions

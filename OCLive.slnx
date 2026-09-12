@@ -1,5 +1,6 @@
 <Solution>
   <Folder Name="/src/">
+    <Project Path="src/OCLive.Application/OCLive.Application.csproj" />
     <Project Path="src/OCLive.Contracts/OCLive.Contracts.csproj" />
     <Project Path="src/OCLive.Core/OCLive.Core.csproj" />
     <Project Path="src/OCLive.Infrastructure/OCLive.Infrastructure.csproj" />
@@ -11,5 +12,8 @@
     <Project Path="tests/OCLive.Core.Tests/OCLive.Core.Tests.csproj" />
     <Project Path="tests/OCLive.Infrastructure.Tests/OCLive.Infrastructure.Tests.csproj" />
     <Project Path="tests/OCLive.Web.Tests/OCLive.Web.Tests.csproj" />
+  </Folder>
+  <Folder Name="/tools/">
+    <Project Path="tools/OCLive.Tools/OCLive.Tools.csproj" />
   </Folder>
 </Solution>
