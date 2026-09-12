@@ -1,0 +1,19 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <IsPackable>true</IsPackable>
+    <PackAsTool>true</PackAsTool>
+    <ToolCommandName>oclive</ToolCommandName>
+    <PackageId>OCLive.Tools</PackageId>
+    <Version>0.1.0</Version>
+    <Authors>OCLive</Authors>
+    <Description>Command-line tools for OCLive repository automation.</Description>
+    <PackageOutputPath>$(MSBuildProjectDirectory)/../../artifacts/tools</PackageOutputPath>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="System.CommandLine" Version="2.0.12" />
+  </ItemGroup>
+</Project>
